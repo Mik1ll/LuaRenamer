@@ -28,9 +28,9 @@
       },
       "Shoko.Abstractions": {
         "type": "Direct",
-        "requested": "[6.0.0-alpha.108, )",
-        "resolved": "6.0.0-alpha.108",
-        "contentHash": "/Lt4ZT4S/0bp1g6ew5/p5a/TC1ZcnCc7Ad0fXzHtB19PcbhWxsETUYWMDKd1Vp0umuqAGSN8IeOoGXIYZjZNGQ==",
+        "requested": "[6.0.0, )",
+        "resolved": "6.0.0",
+        "contentHash": "opv1e6vDlCSwCa60Wd2xIVa+5uSz/72QHCO84+qv7QBr5hl3E3zT5iB4Sx/yqKBMmBgaOCPvZN77+HRDnh52cw==",
         "dependencies": {
           "NJsonSchema": "11.6.1",
           "Newtonsoft.Json": "13.0.4"
@@ -38,9 +38,9 @@
       },
       "Shoko.BuildTools.Targets": {
         "type": "Direct",
-        "requested": "[0.7.2, )",
-        "resolved": "0.7.2",
-        "contentHash": "TgpFH6nHoHM/eHGIKVclYCyFg/Dm83A+/I3gqGvZ3JgabTm6hpuw59zG/KTD6hvSP/GHQ5P8VFJLnUrAvsM2bg==",
+        "requested": "[0.8.1, )",
+        "resolved": "0.8.1",
+        "contentHash": "ZnfD6CpU7IZUr4pZaqHx/8Q1SHfusfcjK9lSWyNyUXJ0XpZQvSBMLTGgMyB5aeHkj/VdXtG5yp3QX1G1LwYQBQ==",
         "dependencies": {
           "Microsoft.Build.Framework": "18.9.6",
           "Microsoft.Build.Utilities.Core": "18.9.6"
@@ -124,7 +124,7 @@
         "dependencies": {
           "KeraLua": "[1.4.11, )",
           "NLua": "[1.7.9, )",
-          "Shoko.Abstractions": "[6.0.0-alpha.108, )"
+          "Shoko.Abstractions": "[6.0.0, )"
         }
       }
     },
