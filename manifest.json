@@ -16,10 +16,48 @@
   "is_meta": false,
   "releases": [
     {
+      "version": "6.4.4",
+      "tag": "v6.4.4+abstr.6.0.1",
+      "released_at": "2026-12-06T06:23:31.2765727Z",
+      "channel": "Stable",
+      "is_meta": false,
+      "dependencies": [],
+      "archives": [
+        {
+          "runtime": "win-x64",
+          "abstraction": "6.0.1",
+          "url": "https://github.com/Mik1ll/LuaRenamer/releases/download/v6.4.4+abstr.6.0.1/LuaRenamer_6.4.4_win-x64.zip",
+          "checksum": "sha256:18f86ef911b1024e5f71de5e9eec61e2c4e129e3a0dab04c1f41c86fccb16795",
+          "packed_size": 644117,
+          "unpacked_size": 1225076
+        },
+        {
+          "runtime": "linux-x64",
+          "abstraction": "6.0.1",
+          "url": "https://github.com/Mik1ll/LuaRenamer/releases/download/v6.4.4+abstr.6.0.1/LuaRenamer_6.4.4_linux-x64.zip",
+          "checksum": "sha256:696fff9f613d7661f2c27815286a2feb0dede01024676a36592a1f52b272a197",
+          "packed_size": 538146,
+          "unpacked_size": 1092280
+        },
+        {
+          "runtime": "linux-arm64",
+          "abstraction": "6.0.1",
+          "url": "https://github.com/Mik1ll/LuaRenamer/releases/download/v6.4.4+abstr.6.0.1/LuaRenamer_6.4.4_linux-arm64.zip",
+          "checksum": "sha256:ae45b87dd342d53b1f6b7af5f761ba1021742a0f7878c77fd6570fcf399e1ba4",
+          "packed_size": 516849,
+          "unpacked_size": 1055598
+        }
+      ],
+      "source_revision": "97839241e8557113af601b0c1cbfe7afa9924dfa",
+      "release_notes": "## What's Changed\n* Title releases with their tag by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/229\n* Archive build-once-release-pipeline by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/230\n* Update to Shoko.Abstractions 6.0.0 and the latest build tools by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/242\n* Bump abstractions version to 6.0.1 by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/243\n\n\n**Full Changelog**: https://github.com/Mik1ll/LuaRenamer/compare/v6.4.1-dev.1+abstr.6.0.0.alpha.108...v6.4.4+abstr.6.0.1"
+    },
+    {
       "version": "6.4.3.1",
       "tag": "v6.4.3-dev.1+abstr.6.0.1",
+      "source_revision": "97839241e8557113af601b0c1cbfe7afa9924dfa",
       "released_at": "2026-12-06T06:02:22.3341049Z",
       "channel": "Dev",
+      "release_notes": "## What's Changed\n* Title releases with their tag by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/229\n* Archive build-once-release-pipeline by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/230\n* Update to Shoko.Abstractions 6.0.0 and the latest build tools by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/242\n* Bump abstractions version to 6.0.1 by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/243\n\n\n**Full Changelog**: https://github.com/Mik1ll/LuaRenamer/compare/v6.4.1-dev.1+abstr.6.0.0.alpha.108...v6.4.3-dev.1+abstr.6.0.1",
       "is_meta": false,
       "dependencies": [],
       "archives": [
@@ -47,9 +85,7 @@
           "packed_size": 516866,
           "unpacked_size": 1055608
         }
-      ],
-      "source_revision": "97839241e8557113af601b0c1cbfe7afa9924dfa",
-      "release_notes": "## What's Changed\n* Title releases with their tag by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/229\n* Archive build-once-release-pipeline by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/230\n* Update to Shoko.Abstractions 6.0.0 and the latest build tools by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/242\n* Bump abstractions version to 6.0.1 by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/243\n\n\n**Full Changelog**: https://github.com/Mik1ll/LuaRenamer/compare/v6.4.1-dev.1+abstr.6.0.0.alpha.108...v6.4.3-dev.1+abstr.6.0.1"
+      ]
     },
     {
       "version": "6.4.1.1",
