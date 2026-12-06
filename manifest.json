@@ -16,10 +16,48 @@
   "is_meta": false,
   "releases": [
     {
+      "version": "6.4.3.1",
+      "tag": "v6.4.3-dev.1+abstr.6.0.1",
+      "released_at": "2026-12-06T06:02:22.3341049Z",
+      "channel": "Dev",
+      "is_meta": false,
+      "dependencies": [],
+      "archives": [
+        {
+          "runtime": "win-x64",
+          "abstraction": "6.0.1",
+          "url": "https://github.com/Mik1ll/LuaRenamer/releases/download/v6.4.3-dev.1+abstr.6.0.1/LuaRenamer_6.4.3.1_win-x64.zip",
+          "checksum": "sha256:0634a7ae6f4256fd755b8aefdb3988d048f2e9d89d09999c4f78c7830854c0ee",
+          "packed_size": 644119,
+          "unpacked_size": 1225086
+        },
+        {
+          "runtime": "linux-x64",
+          "abstraction": "6.0.1",
+          "url": "https://github.com/Mik1ll/LuaRenamer/releases/download/v6.4.3-dev.1+abstr.6.0.1/LuaRenamer_6.4.3.1_linux-x64.zip",
+          "checksum": "sha256:0bf5fd12813f02b89f22e6d48609e2f3257c644472f558e3807c94cf552dd8ec",
+          "packed_size": 538160,
+          "unpacked_size": 1092290
+        },
+        {
+          "runtime": "linux-arm64",
+          "abstraction": "6.0.1",
+          "url": "https://github.com/Mik1ll/LuaRenamer/releases/download/v6.4.3-dev.1+abstr.6.0.1/LuaRenamer_6.4.3.1_linux-arm64.zip",
+          "checksum": "sha256:6e72b467b0c45b142ff1e8cc9f1cff5bbc1cb2c92e3c2ead52f1361c0cedd9a1",
+          "packed_size": 516866,
+          "unpacked_size": 1055608
+        }
+      ],
+      "source_revision": "97839241e8557113af601b0c1cbfe7afa9924dfa",
+      "release_notes": "## What's Changed\n* Title releases with their tag by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/229\n* Archive build-once-release-pipeline by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/230\n* Update to Shoko.Abstractions 6.0.0 and the latest build tools by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/242\n* Bump abstractions version to 6.0.1 by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/243\n\n\n**Full Changelog**: https://github.com/Mik1ll/LuaRenamer/compare/v6.4.1-dev.1+abstr.6.0.0.alpha.108...v6.4.3-dev.1+abstr.6.0.1"
+    },
+    {
       "version": "6.4.1.1",
       "tag": "v6.4.1-dev.1+abstr.6.0.0.alpha.108",
+      "source_revision": "376888ac83a930b059083c47d24b2b2c59576198",
       "released_at": "2026-11-02T08:37:45.3596131Z",
       "channel": "Dev",
+      "release_notes": "## What's Changed\n* Propose ci-platform-matrix by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/215\n* Add a 15-second script timeout by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/217\n* Measure the suite with mutation testing by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/216\n* Bump Microsoft.Extensions.Logging.Abstractions from 10.0.12 to 10.0.14 by @dependabot[bot] in https://github.com/Mik1ll/LuaRenamer/pull/223\n* Bump KeraLua from 1.4.10 to 1.4.11 by @dependabot[bot] in https://github.com/Mik1ll/LuaRenamer/pull/221\n* Bump FsCheck and FsCheck.Xunit.v3 by @dependabot[bot] in https://github.com/Mik1ll/LuaRenamer/pull/220\n* Bump Microsoft.Extensions.Diagnostics.Testing from 10.9.0 to 10.11.0 by @dependabot[bot] in https://github.com/Mik1ll/LuaRenamer/pull/222\n* Build with Shoko.BuildTools.Targets and generate the plugin class by @revam in https://github.com/Mik1ll/LuaRenamer/pull/224\n* Update workflow actions and add an Actions lockfile by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/225\n* Build archives once and release what was tested by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/228\n\n\n**Full Changelog**: https://github.com/Mik1ll/LuaRenamer/compare/v6.4.0-abstr-6.0.0-alpha.108...v6.4.1-dev.1+abstr.6.0.0.alpha.108",
       "is_meta": false,
       "dependencies": [],
       "archives": [
@@ -41,9 +79,7 @@
           "url": "https://github.com/Mik1ll/LuaRenamer/releases/download/v6.4.1-dev.1+abstr.6.0.0.alpha.108/LuaRenamer_6.4.1.1_linux-arm64.zip",
           "checksum": "sha256:2c47f68080b11890129a1b33bac0fcacef9e11863d0b4f9bc860809114478350"
         }
-      ],
-      "source_revision": "376888ac83a930b059083c47d24b2b2c59576198",
-      "release_notes": "## What's Changed\n* Propose ci-platform-matrix by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/215\n* Add a 15-second script timeout by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/217\n* Measure the suite with mutation testing by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/216\n* Bump Microsoft.Extensions.Logging.Abstractions from 10.0.12 to 10.0.14 by @dependabot[bot] in https://github.com/Mik1ll/LuaRenamer/pull/223\n* Bump KeraLua from 1.4.10 to 1.4.11 by @dependabot[bot] in https://github.com/Mik1ll/LuaRenamer/pull/221\n* Bump FsCheck and FsCheck.Xunit.v3 by @dependabot[bot] in https://github.com/Mik1ll/LuaRenamer/pull/220\n* Bump Microsoft.Extensions.Diagnostics.Testing from 10.9.0 to 10.11.0 by @dependabot[bot] in https://github.com/Mik1ll/LuaRenamer/pull/222\n* Build with Shoko.BuildTools.Targets and generate the plugin class by @revam in https://github.com/Mik1ll/LuaRenamer/pull/224\n* Update workflow actions and add an Actions lockfile by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/225\n* Build archives once and release what was tested by @Mik1ll in https://github.com/Mik1ll/LuaRenamer/pull/228\n\n\n**Full Changelog**: https://github.com/Mik1ll/LuaRenamer/compare/v6.4.0-abstr-6.0.0-alpha.108...v6.4.1-dev.1+abstr.6.0.0.alpha.108"
+      ]
     },
     {
       "version": "6.4.0",
